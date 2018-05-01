@@ -1,0 +1,1 @@
+run by mvn spring-boot:run or mvn package && java -jar target/TvShowsProgresser--
